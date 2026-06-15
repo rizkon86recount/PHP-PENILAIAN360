@@ -1,0 +1,12 @@
+version: "3.9"
+
+services:
+  php:
+    build: .
+    container_name: penilaian_360_akhlak
+    ports:
+      - "8080:80"
+    volumes:
+      - ./:/var/www/html
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
